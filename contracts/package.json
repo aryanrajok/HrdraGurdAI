@@ -1,0 +1,17 @@
+{
+    "name": "hederguard-contracts",
+    "version": "1.0.0",
+    "description": "HederGuard AI – Solidity smart contracts for Hedera Testnet",
+    "scripts": {
+        "compile": "npx hardhat compile",
+        "deploy": "npx hardhat run scripts/deploy.ts --network hederaTestnet",
+        "deploy:local": "npx hardhat run scripts/deploy.ts --network hardhat",
+        "test": "npx hardhat test"
+    },
+    "devDependencies": {
+        "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+        "dotenv": "^16.4.7",
+        "hardhat": "^2.22.0",
+        "typescript": "^5.7.3"
+    }
+}

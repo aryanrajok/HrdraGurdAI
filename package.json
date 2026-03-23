@@ -1,0 +1,28 @@
+{
+  "name": "hederguard-ai",
+  "version": "1.0.0",
+  "description": "AI Token Risk Agent – Autonomous safety scoring for Hedera tokens with HCS attestation & HOL Registry integration",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npx tsx watch src/index.ts",
+    "build": "cd frontend && npm run build",
+    "setup": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "register-agent": "cd backend && npx tsx src/scripts/register-agent.ts",
+    "lint": "cd frontend && npm run lint"
+  },
+  "keywords": [
+    "hedera",
+    "hcs-10",
+    "ai-agent",
+    "token-risk",
+    "hol-registry",
+    "hackathon"
+  ],
+  "author": "HederGuard AI Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
